@@ -1,0 +1,173 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "4GMX+PVG",
+        "nama_jalan": "Alvares Buah, Jalan Encep Kartawira, Citereup, Cimahi Utara",
+        "desa_kelurahan": "Citereup",
+        "kecamatan": "Cimahi Utara",
+        "kabupaten": "Kota Cimahi",
+        "provinsi": "Jawa Barat"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            107.5465,
+            -6.8712
+          ],
+          [
+            107.547,
+            -6.8715
+          ],
+          [
+            107.5475,
+            -6.872
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "CTR-002",
+        "nama_jalan": "Jalan Kebon Manggu",
+        "desa_kelurahan": "Citereup",
+        "kecamatan": "Cimahi Utara",
+        "kabupaten": "Kota Cimahi",
+        "provinsi": "Jawa Barat"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            107.5478,
+            -6.8723
+          ],
+          [
+            107.5485,
+            -6.8727
+          ],
+          [
+            107.549,
+            -6.8731
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "CTR-003",
+        "nama_jalan": "Jalan Cibeber",
+        "desa_kelurahan": "Citereup",
+        "kecamatan": "Cimahi Utara",
+        "kabupaten": "Kota Cimahi",
+        "provinsi": "Jawa Barat"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            107.5493,
+            -6.8735
+          ],
+          [
+            107.5499,
+            -6.874
+          ],
+          [
+            107.5504,
+            -6.8744
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "CTR-004",
+        "nama_jalan": "Jalan Babakan Hurip",
+        "desa_kelurahan": "Citereup",
+        "kecamatan": "Cimahi Utara",
+        "kabupaten": "Kota Cimahi",
+        "provinsi": "Jawa Barat"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            107.5508,
+            -6.8747
+          ],
+          [
+            107.5513,
+            -6.8751
+          ],
+          [
+            107.5518,
+            -6.8756
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "CTR-005",
+        "nama_jalan": "Jalan Kolonel Masturi",
+        "desa_kelurahan": "Citereup",
+        "kecamatan": "Cimahi Utara",
+        "kabupaten": "Kota Cimahi",
+        "provinsi": "Jawa Barat"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            107.5521,
+            -6.8759
+          ],
+          [
+            107.5528,
+            -6.8763
+          ],
+          [
+            107.5533,
+            -6.8768
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "CTR-006",
+        "nama_jalan": "Jalan Cihanjuang",
+        "desa_kelurahan": "Citereup",
+        "kecamatan": "Cimahi Utara",
+        "kabupaten": "Kota Cimahi",
+        "provinsi": "Jawa Barat"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            107.5537,
+            -6.8771
+          ],
+          [
+            107.5542,
+            -6.8775
+          ],
+          [
+            107.5548,
+            -6.8779
+          ]
+        ]
+      }
+    }
+  ]
+}
